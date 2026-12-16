@@ -11,4 +11,3 @@ Python 3.13. Run from this folder:
     pip install -r requirements.txt
     python main.py                      # about 2 minutes on a 10-core CPU
     python main.py --train ddpg         # optional, or dqn; then: python main.py --models new_model.pt
-Not included: discount 0.9, the battery and secrecy examples, tuning, confidence intervals and plots.
